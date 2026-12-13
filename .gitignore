@@ -1,0 +1,6 @@
+# dependencies
+node_modules/
+venv/
+__pycache__/
+# konfigurasi lokal, jangan di-commit
+.env

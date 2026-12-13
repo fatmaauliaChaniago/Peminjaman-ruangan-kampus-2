@@ -1,0 +1,5 @@
+[
+  {"room_id": "R01", "nama_ruangan": "Aula Utama", "kategori": "Aula", "kapasitas": 150, "status": "Tersedia"},
+  {"room_id": "R02", "nama_ruangan": "Ruang Lab IoT", "kategori": "Laboratorium", "kapasitas": 30, "status": "Dipinjam"},
+  {"room_id": "R03", "nama_ruangan": "Ruang Kelas Gedung Rektorat 301", "kategori": "Ruang Kelas", "kapasitas": 40, "status": "Tersedia"}
+]
